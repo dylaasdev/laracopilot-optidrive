@@ -8,19 +8,19 @@ class AdminAuthController extends Controller
 {
     private $adminUsers = [
         [
-            'email' => 'admin@skillpath.com',
+            'email' => 'admin@devnexus.com',
             'password' => 'admin123',
             'name' => 'System Administrator',
             'role' => 'Super Admin'
         ],
         [
-            'email' => 'manager@skillpath.com',
+            'email' => 'manager@devnexus.com',
             'password' => 'manager123',
             'name' => 'Content Manager',
             'role' => 'Manager'
         ],
         [
-            'email' => 'supervisor@skillpath.com',
+            'email' => 'supervisor@devnexus.com',
             'password' => 'supervisor123',
             'name' => 'Learning Supervisor',
             'role' => 'Supervisor'

@@ -8,7 +8,7 @@
         <div class="text-center fade-in">
             <div class="mb-8">
                 <div class="inline-flex items-center bg-gradient-to-r from-blue-100 to-purple-100 rounded-full px-6 py-3 mb-6">
-                    <span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent font-semibold text-sm">🚀 AI-Powered Learning Platform</span>
+                    <span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent font-semibold text-sm">🚀 AI-Driven Learning Platform</span>
                 </div>
             </div>
             
